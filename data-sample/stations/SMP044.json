@@ -1,0 +1,60 @@
+{
+ "id": "SMP044",
+ "name": "サンプル44",
+ "lines": [
+  "サンプル地下鉄 C線"
+ ],
+ "lon": 139.648522,
+ "lat": 35.591762,
+ "passengers": {
+  "year": 2024,
+  "count": 49659
+ },
+ "municipality_code": "13121",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 34,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 2,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第4小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 1
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 624852,
+  "yoy_avg_pct": 4.6,
+  "points": 4
+ },
+ "child_population": {
+  "years": {
+   "2025": 1103,
+   "2035": 1095
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -0.7
+ },
+ "municipal": {
+  "name": "足立区",
+  "preschool_population": "23034",
+  "childcare_users": "14199",
+  "childcare_rate_pct": "61.6",
+  "waiting_children": "106",
+  "waiting_children_prev_year": "7",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-28"
+ }
+}

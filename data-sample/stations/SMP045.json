@@ -1,0 +1,60 @@
+{
+ "id": "SMP045",
+ "name": "サンプル45",
+ "lines": [
+  "サンプル鉄道 B線"
+ ],
+ "lon": 139.694338,
+ "lat": 35.685935,
+ "passengers": {
+  "year": 2024,
+  "count": 115637
+ },
+ "municipality_code": "13122",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 30,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 11,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第3小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 652624,
+  "yoy_avg_pct": 2.39,
+  "points": 1
+ },
+ "child_population": {
+  "years": {
+   "2025": 2050,
+   "2035": 2032
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -0.9
+ },
+ "municipal": {
+  "name": "葛飾区",
+  "preschool_population": "16534",
+  "childcare_users": "11332",
+  "childcare_rate_pct": "68.5",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-28"
+ }
+}

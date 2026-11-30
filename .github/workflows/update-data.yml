@@ -1,0 +1,47 @@
+name: update-station-data
+
+on:
+  schedule:
+    - cron: "17 18 3 * *"   # 毎月4日 03:17 JST（UTC 3日 18:17）
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "処理する駅数（0=全駅）"
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # APIレスポンスのタイルキャッシュ（25日以内のものは再取得しない）
+      - uses: actions/cache@v4
+        with:
+          path: .cache/reinfolib
+          key: reinfolib-${{ github.run_id }}
+          restore-keys: reinfolib-
+
+      - name: Test
+        run: python test_build.py
+
+      - name: Build data
+        env:
+          REINFOLIB_API_KEY: ${{ secrets.REINFOLIB_API_KEY }}
+        run: python build_station_data.py --area tokyo23 --out data --limit "${{ github.event.inputs.limit || '0' }}"
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: monthly update $(date +%Y-%m-%d)"
+          git push

@@ -1,0 +1,61 @@
+{
+ "id": "SMP034",
+ "name": "サンプル34",
+ "lines": [
+  "サンプル地下鉄 C線",
+  "サンプル鉄道 A線"
+ ],
+ "lon": 139.714776,
+ "lat": 35.618099,
+ "passengers": {
+  "year": 2024,
+  "count": 251576
+ },
+ "municipality_code": "13111",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 23,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 12,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第6小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 1990170,
+  "yoy_avg_pct": 6.2,
+  "points": 6
+ },
+ "child_population": {
+  "years": {
+   "2025": 2182,
+   "2035": 2287
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 4.8
+ },
+ "municipal": {
+  "name": "大田区",
+  "preschool_population": "26009",
+  "childcare_users": "16499",
+  "childcare_rate_pct": "63.4",
+  "waiting_children": "48",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-28"
+ }
+}

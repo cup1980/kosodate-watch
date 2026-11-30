@@ -1,0 +1,898 @@
+[
+ {
+  "id": "SMP001",
+  "name": "サンプル1",
+  "lines": [
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.779857,
+  "lat": 35.584502,
+  "municipality_code": "13101",
+  "passengers": 21663,
+  "nursery_count": 20,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 2,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第4小学校",
+  "flood_rank": 3,
+  "land_price": 829895,
+  "child_pop_change_pct_10y": -11.3
+ },
+ {
+  "id": "SMP002",
+  "name": "サンプル2",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.782471,
+  "lat": 35.678089,
+  "municipality_code": "13102",
+  "passengers": 86516,
+  "nursery_count": 17,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 13,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第2小学校",
+  "flood_rank": 0,
+  "land_price": 427257,
+  "child_pop_change_pct_10y": -0.3
+ },
+ {
+  "id": "SMP003",
+  "name": "サンプル3",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.831874,
+  "lat": 35.688671,
+  "municipality_code": "13103",
+  "passengers": 194600,
+  "nursery_count": 5,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 12,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第1小学校",
+  "flood_rank": 1,
+  "land_price": 923558,
+  "child_pop_change_pct_10y": -4.2
+ },
+ {
+  "id": "SMP004",
+  "name": "サンプル4",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.833829,
+  "lat": 35.735967,
+  "municipality_code": "13104",
+  "passengers": 144973,
+  "nursery_count": 27,
+  "kindergarten_count": 1,
+  "pediatric_clinic_count": 10,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第9小学校",
+  "flood_rank": 0,
+  "land_price": 1930217,
+  "child_pop_change_pct_10y": -4.4
+ },
+ {
+  "id": "SMP005",
+  "name": "サンプル5",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.687487,
+  "lat": 35.74657,
+  "municipality_code": "13105",
+  "passengers": 215325,
+  "nursery_count": 38,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 2,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 0,
+  "land_price": 634620,
+  "child_pop_change_pct_10y": 2.5
+ },
+ {
+  "id": "SMP006",
+  "name": "サンプル6",
+  "lines": [
+   "サンプル地下鉄 D線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.841171,
+  "lat": 35.695713,
+  "municipality_code": "13106",
+  "passengers": 119987,
+  "nursery_count": 12,
+  "kindergarten_count": 2,
+  "pediatric_clinic_count": 9,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第2小学校",
+  "flood_rank": 3,
+  "land_price": 1502018,
+  "child_pop_change_pct_10y": -13.8
+ },
+ {
+  "id": "SMP007",
+  "name": "サンプル7",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.776862,
+  "lat": 35.722574,
+  "municipality_code": "13107",
+  "passengers": 11019,
+  "nursery_count": 30,
+  "kindergarten_count": 1,
+  "pediatric_clinic_count": 11,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 2,
+  "land_price": 2000627,
+  "child_pop_change_pct_10y": -16.1
+ },
+ {
+  "id": "SMP008",
+  "name": "サンプル8",
+  "lines": [
+   "サンプル鉄道 A線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.733431,
+  "lat": 35.751687,
+  "municipality_code": "13108",
+  "passengers": 201038,
+  "nursery_count": 19,
+  "kindergarten_count": 2,
+  "pediatric_clinic_count": 9,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 3,
+  "land_price": 846319,
+  "child_pop_change_pct_10y": 4.9
+ },
+ {
+  "id": "SMP009",
+  "name": "サンプル9",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.83968,
+  "lat": 35.7297,
+  "municipality_code": "13109",
+  "passengers": 70934,
+  "nursery_count": 22,
+  "kindergarten_count": 2,
+  "pediatric_clinic_count": 11,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第9小学校",
+  "flood_rank": 0,
+  "land_price": 730331,
+  "child_pop_change_pct_10y": -16.3
+ },
+ {
+  "id": "SMP010",
+  "name": "サンプル10",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.725784,
+  "lat": 35.618124,
+  "municipality_code": "13110",
+  "passengers": 200779,
+  "nursery_count": 37,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 15,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第2小学校",
+  "flood_rank": 3,
+  "land_price": 1243688,
+  "child_pop_change_pct_10y": 3.9
+ },
+ {
+  "id": "SMP011",
+  "name": "サンプル11",
+  "lines": [
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.625259,
+  "lat": 35.679706,
+  "municipality_code": "13111",
+  "passengers": 178239,
+  "nursery_count": 40,
+  "kindergarten_count": 1,
+  "pediatric_clinic_count": 9,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第5小学校",
+  "flood_rank": 0,
+  "land_price": 646934,
+  "child_pop_change_pct_10y": -17.8
+ },
+ {
+  "id": "SMP012",
+  "name": "サンプル12",
+  "lines": [
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.800838,
+  "lat": 35.738829,
+  "municipality_code": "13112",
+  "passengers": 55819,
+  "nursery_count": 39,
+  "kindergarten_count": 6,
+  "pediatric_clinic_count": 6,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第7小学校",
+  "flood_rank": 1,
+  "land_price": 2383792,
+  "child_pop_change_pct_10y": -10.7
+ },
+ {
+  "id": "SMP013",
+  "name": "サンプル13",
+  "lines": [
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.788341,
+  "lat": 35.75715,
+  "municipality_code": "13113",
+  "passengers": 104724,
+  "nursery_count": 9,
+  "kindergarten_count": 8,
+  "pediatric_clinic_count": 8,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第7小学校",
+  "flood_rank": 0,
+  "land_price": 1823138,
+  "child_pop_change_pct_10y": -5.9
+ },
+ {
+  "id": "SMP014",
+  "name": "サンプル14",
+  "lines": [
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.838621,
+  "lat": 35.593569,
+  "municipality_code": "13114",
+  "passengers": 218078,
+  "nursery_count": 38,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 8,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第7小学校",
+  "flood_rank": 0,
+  "land_price": 461898,
+  "child_pop_change_pct_10y": -16.5
+ },
+ {
+  "id": "SMP015",
+  "name": "サンプル15",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.866327,
+  "lat": 35.627737,
+  "municipality_code": "13115",
+  "passengers": 119137,
+  "nursery_count": 32,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 10,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 0,
+  "land_price": 2441247,
+  "child_pop_change_pct_10y": -5.3
+ },
+ {
+  "id": "SMP016",
+  "name": "サンプル16",
+  "lines": [
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.745713,
+  "lat": 35.73349,
+  "municipality_code": "13116",
+  "passengers": 128314,
+  "nursery_count": 13,
+  "kindergarten_count": 6,
+  "pediatric_clinic_count": 2,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第1小学校",
+  "flood_rank": 0,
+  "land_price": 736011,
+  "child_pop_change_pct_10y": 10.8
+ },
+ {
+  "id": "SMP017",
+  "name": "サンプル17",
+  "lines": [
+   "サンプル地下鉄 D線",
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.761307,
+  "lat": 35.636947,
+  "municipality_code": "13117",
+  "passengers": 162284,
+  "nursery_count": 19,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 6,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第1小学校",
+  "flood_rank": 0,
+  "land_price": 1717782,
+  "child_pop_change_pct_10y": 2.1
+ },
+ {
+  "id": "SMP018",
+  "name": "サンプル18",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.869024,
+  "lat": 35.593187,
+  "municipality_code": "13118",
+  "passengers": 154415,
+  "nursery_count": 16,
+  "kindergarten_count": 2,
+  "pediatric_clinic_count": 8,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第9小学校",
+  "flood_rank": 0,
+  "land_price": 1863849,
+  "child_pop_change_pct_10y": -10.0
+ },
+ {
+  "id": "SMP019",
+  "name": "サンプル19",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.694845,
+  "lat": 35.69941,
+  "municipality_code": "13119",
+  "passengers": 152721,
+  "nursery_count": 11,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 12,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第4小学校",
+  "flood_rank": 3,
+  "land_price": 848941,
+  "child_pop_change_pct_10y": -14.5
+ },
+ {
+  "id": "SMP020",
+  "name": "サンプル20",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.846334,
+  "lat": 35.732299,
+  "municipality_code": "13120",
+  "passengers": 73587,
+  "nursery_count": 8,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 3,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第9小学校",
+  "flood_rank": 0,
+  "land_price": 1560480,
+  "child_pop_change_pct_10y": -5.3
+ },
+ {
+  "id": "SMP021",
+  "name": "サンプル21",
+  "lines": [
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.638811,
+  "lat": 35.738959,
+  "municipality_code": "13121",
+  "passengers": 71818,
+  "nursery_count": 12,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 5,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第1小学校",
+  "flood_rank": 2,
+  "land_price": 1948604,
+  "child_pop_change_pct_10y": -16.9
+ },
+ {
+  "id": "SMP022",
+  "name": "サンプル22",
+  "lines": [
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.786733,
+  "lat": 35.643662,
+  "municipality_code": "13122",
+  "passengers": 221161,
+  "nursery_count": 38,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 3,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第7小学校",
+  "flood_rank": 0,
+  "land_price": 1048243,
+  "child_pop_change_pct_10y": 11.2
+ },
+ {
+  "id": "SMP023",
+  "name": "サンプル23",
+  "lines": [
+   "サンプル鉄道 A線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.647024,
+  "lat": 35.73699,
+  "municipality_code": "13123",
+  "passengers": 17406,
+  "nursery_count": 33,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 7,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第5小学校",
+  "flood_rank": 0,
+  "land_price": 2330651,
+  "child_pop_change_pct_10y": -12.0
+ },
+ {
+  "id": "SMP024",
+  "name": "サンプル24",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.707787,
+  "lat": 35.671693,
+  "municipality_code": "13101",
+  "passengers": 25057,
+  "nursery_count": 37,
+  "kindergarten_count": 1,
+  "pediatric_clinic_count": 10,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 0,
+  "land_price": 883778,
+  "child_pop_change_pct_10y": 10.2
+ },
+ {
+  "id": "SMP025",
+  "name": "サンプル25",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.648911,
+  "lat": 35.741911,
+  "municipality_code": "13102",
+  "passengers": 231124,
+  "nursery_count": 15,
+  "kindergarten_count": 1,
+  "pediatric_clinic_count": 11,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 0,
+  "land_price": 2228957,
+  "child_pop_change_pct_10y": -16.7
+ },
+ {
+  "id": "SMP026",
+  "name": "サンプル26",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.746781,
+  "lat": 35.700041,
+  "municipality_code": "13103",
+  "passengers": 96240,
+  "nursery_count": 23,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 7,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第5小学校",
+  "flood_rank": 0,
+  "land_price": 933883,
+  "child_pop_change_pct_10y": 2.9
+ },
+ {
+  "id": "SMP027",
+  "name": "サンプル27",
+  "lines": [
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.771665,
+  "lat": 35.638005,
+  "municipality_code": "13104",
+  "passengers": 153785,
+  "nursery_count": 31,
+  "kindergarten_count": 8,
+  "pediatric_clinic_count": 11,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第2小学校",
+  "flood_rank": 3,
+  "land_price": 2384686,
+  "child_pop_change_pct_10y": 2.3
+ },
+ {
+  "id": "SMP028",
+  "name": "サンプル28",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.821641,
+  "lat": 35.606524,
+  "municipality_code": "13105",
+  "passengers": 206315,
+  "nursery_count": 5,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 7,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第3小学校",
+  "flood_rank": 1,
+  "land_price": 705463,
+  "child_pop_change_pct_10y": 11.5
+ },
+ {
+  "id": "SMP029",
+  "name": "サンプル29",
+  "lines": [
+   "サンプル地下鉄 D線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.814605,
+  "lat": 35.619391,
+  "municipality_code": "13106",
+  "passengers": 283466,
+  "nursery_count": 36,
+  "kindergarten_count": 8,
+  "pediatric_clinic_count": 10,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第8小学校",
+  "flood_rank": 0,
+  "land_price": 1445213,
+  "child_pop_change_pct_10y": -16.5
+ },
+ {
+  "id": "SMP030",
+  "name": "サンプル30",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.731478,
+  "lat": 35.608648,
+  "municipality_code": "13107",
+  "passengers": 130433,
+  "nursery_count": 33,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 8,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第5小学校",
+  "flood_rank": 3,
+  "land_price": 1436998,
+  "child_pop_change_pct_10y": -10.2
+ },
+ {
+  "id": "SMP031",
+  "name": "サンプル31",
+  "lines": [
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.843257,
+  "lat": 35.594504,
+  "municipality_code": "13108",
+  "passengers": 222510,
+  "nursery_count": 12,
+  "kindergarten_count": 6,
+  "pediatric_clinic_count": 6,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第7小学校",
+  "flood_rank": 3,
+  "land_price": 1040911,
+  "child_pop_change_pct_10y": -6.5
+ },
+ {
+  "id": "SMP032",
+  "name": "サンプル32",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.717369,
+  "lat": 35.718563,
+  "municipality_code": "13109",
+  "passengers": 224687,
+  "nursery_count": 4,
+  "kindergarten_count": 8,
+  "pediatric_clinic_count": 12,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第8小学校",
+  "flood_rank": 0,
+  "land_price": 2400598,
+  "child_pop_change_pct_10y": -0.7
+ },
+ {
+  "id": "SMP033",
+  "name": "サンプル33",
+  "lines": [
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.627256,
+  "lat": 35.640503,
+  "municipality_code": "13110",
+  "passengers": 19209,
+  "nursery_count": 28,
+  "kindergarten_count": 1,
+  "pediatric_clinic_count": 11,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第3小学校",
+  "flood_rank": 0,
+  "land_price": 2360376,
+  "child_pop_change_pct_10y": -13.0
+ },
+ {
+  "id": "SMP034",
+  "name": "サンプル34",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.714776,
+  "lat": 35.618099,
+  "municipality_code": "13111",
+  "passengers": 251576,
+  "nursery_count": 23,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 12,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 0,
+  "land_price": 1990170,
+  "child_pop_change_pct_10y": 4.8
+ },
+ {
+  "id": "SMP035",
+  "name": "サンプル35",
+  "lines": [
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.630065,
+  "lat": 35.585585,
+  "municipality_code": "13112",
+  "passengers": 64973,
+  "nursery_count": 18,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 8,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 0,
+  "land_price": 1039137,
+  "child_pop_change_pct_10y": 7.2
+ },
+ {
+  "id": "SMP036",
+  "name": "サンプル36",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル地下鉄 D線"
+  ],
+  "lon": 139.799589,
+  "lat": 35.720003,
+  "municipality_code": "13113",
+  "passengers": 108981,
+  "nursery_count": 13,
+  "kindergarten_count": 1,
+  "pediatric_clinic_count": 10,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第2小学校",
+  "flood_rank": 0,
+  "land_price": 507703,
+  "child_pop_change_pct_10y": -14.8
+ },
+ {
+  "id": "SMP037",
+  "name": "サンプル37",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.821382,
+  "lat": 35.723321,
+  "municipality_code": "13114",
+  "passengers": 183903,
+  "nursery_count": 39,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 14,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第8小学校",
+  "flood_rank": 3,
+  "land_price": 2196747,
+  "child_pop_change_pct_10y": -7.6
+ },
+ {
+  "id": "SMP038",
+  "name": "サンプル38",
+  "lines": [
+   "サンプル地下鉄 D線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.778896,
+  "lat": 35.729167,
+  "municipality_code": "13115",
+  "passengers": 145716,
+  "nursery_count": 12,
+  "kindergarten_count": 5,
+  "pediatric_clinic_count": 14,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第2小学校",
+  "flood_rank": 2,
+  "land_price": 1532807,
+  "child_pop_change_pct_10y": -12.7
+ },
+ {
+  "id": "SMP039",
+  "name": "サンプル39",
+  "lines": [
+   "サンプル地下鉄 D線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.807619,
+  "lat": 35.682573,
+  "municipality_code": "13116",
+  "passengers": 140451,
+  "nursery_count": 27,
+  "kindergarten_count": 5,
+  "pediatric_clinic_count": 5,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第9小学校",
+  "flood_rank": 0,
+  "land_price": 1763208,
+  "child_pop_change_pct_10y": -17.1
+ },
+ {
+  "id": "SMP040",
+  "name": "サンプル40",
+  "lines": [
+   "サンプル地下鉄 D線",
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.641403,
+  "lat": 35.709613,
+  "municipality_code": "13117",
+  "passengers": 53786,
+  "nursery_count": 34,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 4,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第4小学校",
+  "flood_rank": 3,
+  "land_price": 2396879,
+  "child_pop_change_pct_10y": 4.7
+ },
+ {
+  "id": "SMP041",
+  "name": "サンプル41",
+  "lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.738315,
+  "lat": 35.675566,
+  "municipality_code": "13118",
+  "passengers": 136807,
+  "nursery_count": 30,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 2,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第6小学校",
+  "flood_rank": 3,
+  "land_price": 1875600,
+  "child_pop_change_pct_10y": -1.5
+ },
+ {
+  "id": "SMP042",
+  "name": "サンプル42",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.666287,
+  "lat": 35.618949,
+  "municipality_code": "13119",
+  "passengers": 124266,
+  "nursery_count": 33,
+  "kindergarten_count": 5,
+  "pediatric_clinic_count": 3,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第1小学校",
+  "flood_rank": 0,
+  "land_price": 1586982,
+  "child_pop_change_pct_10y": 3.7
+ },
+ {
+  "id": "SMP043",
+  "name": "サンプル43",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.75834,
+  "lat": 35.705535,
+  "municipality_code": "13120",
+  "passengers": 251099,
+  "nursery_count": 11,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 8,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第3小学校",
+  "flood_rank": 0,
+  "land_price": 2458894,
+  "child_pop_change_pct_10y": 8.1
+ },
+ {
+  "id": "SMP044",
+  "name": "サンプル44",
+  "lines": [
+   "サンプル地下鉄 C線"
+  ],
+  "lon": 139.648522,
+  "lat": 35.591762,
+  "municipality_code": "13121",
+  "passengers": 49659,
+  "nursery_count": 34,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 2,
+  "hospital_count": 3,
+  "elementary_district": "サンプル第4小学校",
+  "flood_rank": 0,
+  "land_price": 624852,
+  "child_pop_change_pct_10y": -0.7
+ },
+ {
+  "id": "SMP045",
+  "name": "サンプル45",
+  "lines": [
+   "サンプル鉄道 B線"
+  ],
+  "lon": 139.694338,
+  "lat": 35.685935,
+  "municipality_code": "13122",
+  "passengers": 115637,
+  "nursery_count": 30,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 11,
+  "hospital_count": 0,
+  "elementary_district": "サンプル第3小学校",
+  "flood_rank": 2,
+  "land_price": 652624,
+  "child_pop_change_pct_10y": -0.9
+ },
+ {
+  "id": "SMP046",
+  "name": "サンプル46",
+  "lines": [
+   "サンプル地下鉄 D線",
+   "サンプル鉄道 A線"
+  ],
+  "lon": 139.659133,
+  "lat": 35.653533,
+  "municipality_code": "13123",
+  "passengers": 127381,
+  "nursery_count": 33,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 13,
+  "hospital_count": 1,
+  "elementary_district": "サンプル第7小学校",
+  "flood_rank": 3,
+  "land_price": 1608399,
+  "child_pop_change_pct_10y": -17.0
+ }
+]

@@ -1,0 +1,6 @@
+node_modules/
+.next/
+out/
+.cache/
+__pycache__/
+next-env.d.ts

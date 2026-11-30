@@ -1,0 +1,60 @@
+{
+ "id": "SMP021",
+ "name": "サンプル21",
+ "lines": [
+  "サンプル地下鉄 D線"
+ ],
+ "lon": 139.638811,
+ "lat": 35.738959,
+ "passengers": {
+  "year": 2024,
+  "count": 71818
+ },
+ "municipality_code": "13121",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 12,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 5,
+  "hospital_count": 2,
+  "elementary_district": "サンプル第1小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 1948604,
+  "yoy_avg_pct": 2.68,
+  "points": 2
+ },
+ "child_population": {
+  "years": {
+   "2025": 3034,
+   "2035": 2521
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -16.9
+ },
+ "municipal": {
+  "name": "足立区",
+  "preschool_population": "23034",
+  "childcare_users": "14199",
+  "childcare_rate_pct": "61.6",
+  "waiting_children": "106",
+  "waiting_children_prev_year": "7",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-28"
+ }
+}

@@ -1,0 +1,1054 @@
+[
+ {
+  "ids": [
+   "SMP014",
+   "SMP031"
+  ],
+  "distance_km": 0.43,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP023",
+   "SMP025"
+  ],
+  "distance_km": 0.57,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP009",
+   "SMP020"
+  ],
+  "distance_km": 0.67,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP007",
+   "SMP038"
+  ],
+  "distance_km": 0.75,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP021",
+   "SMP023"
+  ],
+  "distance_km": 0.77,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP004",
+   "SMP009"
+  ],
+  "distance_km": 0.87,
+  "shared_lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP017",
+   "SMP027"
+  ],
+  "distance_km": 0.94,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP021",
+   "SMP025"
+  ],
+  "distance_km": 0.97,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP010",
+   "SMP034"
+  ],
+  "distance_km": 1.0,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP003",
+   "SMP006"
+  ],
+  "distance_km": 1.15,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP010",
+   "SMP030"
+  ],
+  "distance_km": 1.17,
+  "shared_lines": [
+   "サンプル地下鉄 C線",
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP004",
+   "SMP020"
+  ],
+  "distance_km": 1.2,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP026",
+   "SMP043"
+  ],
+  "distance_km": 1.21,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP019",
+   "SMP045"
+  ],
+  "distance_km": 1.49,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP022",
+   "SMP027"
+  ],
+  "distance_km": 1.5,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP028",
+   "SMP029"
+  ],
+  "distance_km": 1.56,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP004",
+   "SMP037"
+  ],
+  "distance_km": 1.79,
+  "shared_lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP009",
+   "SMP037"
+  ],
+  "distance_km": 1.8,
+  "shared_lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP035",
+   "SMP044"
+  ],
+  "distance_km": 1.81,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP030",
+   "SMP034"
+  ],
+  "distance_km": 1.84,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP024",
+   "SMP045"
+  ],
+  "distance_km": 1.99,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP036",
+   "SMP037"
+  ],
+  "distance_km": 2.0,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP007",
+   "SMP036"
+  ],
+  "distance_km": 2.07,
+  "shared_lines": [
+   "サンプル地下鉄 C線",
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP012",
+   "SMP036"
+  ],
+  "distance_km": 2.08,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP014",
+   "SMP028"
+  ],
+  "distance_km": 2.1,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP036",
+   "SMP038"
+  ],
+  "distance_km": 2.13,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP012",
+   "SMP038"
+  ],
+  "distance_km": 2.25,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP003",
+   "SMP039"
+  ],
+  "distance_km": 2.29,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP008",
+   "SMP016"
+  ],
+  "distance_km": 2.3,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP012",
+   "SMP013"
+  ],
+  "distance_km": 2.32,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP002",
+   "SMP039"
+  ],
+  "distance_km": 2.33,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP018",
+   "SMP031"
+  ],
+  "distance_km": 2.34,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP028",
+   "SMP031"
+  ],
+  "distance_km": 2.37,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP017",
+   "SMP022"
+  ],
+  "distance_km": 2.42,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP020",
+   "SMP037"
+  ],
+  "distance_km": 2.46,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP007",
+   "SMP043"
+  ],
+  "distance_km": 2.52,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP012",
+   "SMP037"
+  ],
+  "distance_km": 2.53,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP014",
+   "SMP018"
+  ],
+  "distance_km": 2.75,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP024",
+   "SMP041"
+  ],
+  "distance_km": 2.79,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP026",
+   "SMP041"
+  ],
+  "distance_km": 2.81,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP007",
+   "SMP012"
+  ],
+  "distance_km": 2.82,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP019",
+   "SMP032"
+  ],
+  "distance_km": 2.94,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP004",
+   "SMP012"
+  ],
+  "distance_km": 3.0,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP016",
+   "SMP038"
+  ],
+  "distance_km": 3.04,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP016",
+   "SMP032"
+  ],
+  "distance_km": 3.05,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP007",
+   "SMP016"
+  ],
+  "distance_km": 3.06,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP023",
+   "SMP040"
+  ],
+  "distance_km": 3.07,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP013",
+   "SMP038"
+  ],
+  "distance_km": 3.21,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP038",
+   "SMP043"
+  ],
+  "distance_km": 3.21,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP033",
+   "SMP046"
+  ],
+  "distance_km": 3.22,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP021",
+   "SMP040"
+  ],
+  "distance_km": 3.25,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP019",
+   "SMP024"
+  ],
+  "distance_km": 3.28,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP016",
+   "SMP043"
+  ],
+  "distance_km": 3.29,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP006",
+   "SMP039"
+  ],
+  "distance_km": 3.36,
+  "shared_lines": [
+   "サンプル地下鉄 D線",
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP026",
+   "SMP032"
+  ],
+  "distance_km": 3.36,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP042",
+   "SMP044"
+  ],
+  "distance_km": 3.41,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP005",
+   "SMP025"
+  ],
+  "distance_km": 3.52,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP006",
+   "SMP037"
+  ],
+  "distance_km": 3.54,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP014",
+   "SMP029"
+  ],
+  "distance_km": 3.59,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP011",
+   "SMP040"
+  ],
+  "distance_km": 3.61,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP025",
+   "SMP040"
+  ],
+  "distance_km": 3.64,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP009",
+   "SMP012"
+  ],
+  "distance_km": 3.65,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP022",
+   "SMP029"
+  ],
+  "distance_km": 3.68,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP007",
+   "SMP026"
+  ],
+  "distance_km": 3.69,
+  "shared_lines": [
+   "サンプル地下鉄 C線",
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP002",
+   "SMP043"
+  ],
+  "distance_km": 3.74,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP006",
+   "SMP009"
+  ],
+  "distance_km": 3.76,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP029",
+   "SMP031"
+  ],
+  "distance_km": 3.78,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP041",
+   "SMP043"
+  ],
+  "distance_km": 3.78,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP005",
+   "SMP023"
+  ],
+  "distance_km": 3.81,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP002",
+   "SMP022"
+  ],
+  "distance_km": 3.83,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP010",
+   "SMP017"
+  ],
+  "distance_km": 3.83,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP015",
+   "SMP018"
+  ],
+  "distance_km": 3.83,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP042",
+   "SMP046"
+  ],
+  "distance_km": 3.88,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP008",
+   "SMP032"
+  ],
+  "distance_km": 3.94,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP003",
+   "SMP037"
+  ],
+  "distance_km": 3.95,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP007",
+   "SMP013"
+  ],
+  "distance_km": 3.96,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP002",
+   "SMP041"
+  ],
+  "distance_km": 4.0,
+  "shared_lines": [
+   "サンプル地下鉄 C線",
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP006",
+   "SMP020"
+  ],
+  "distance_km": 4.07,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP005",
+   "SMP032"
+  ],
+  "distance_km": 4.11,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP017",
+   "SMP030"
+  ],
+  "distance_km": 4.13,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP041",
+   "SMP045"
+  ],
+  "distance_km": 4.14,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP032",
+   "SMP045"
+  ],
+  "distance_km": 4.17,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP005",
+   "SMP008"
+  ],
+  "distance_km": 4.19,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP036",
+   "SMP039"
+  ],
+  "distance_km": 4.2,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP011",
+   "SMP046"
+  ],
+  "distance_km": 4.21,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP013",
+   "SMP036"
+  ],
+  "distance_km": 4.23,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP015",
+   "SMP031"
+  ],
+  "distance_km": 4.23,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP033",
+   "SMP042"
+  ],
+  "distance_km": 4.26,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP011",
+   "SMP033"
+  ],
+  "distance_km": 4.34,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP034",
+   "SMP042"
+  ],
+  "distance_km": 4.39,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP027",
+   "SMP029"
+  ],
+  "distance_km": 4.4,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP005",
+   "SMP021"
+  ],
+  "distance_km": 4.48,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP001",
+   "SMP028"
+  ],
+  "distance_km": 4.5,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP003",
+   "SMP036"
+  ],
+  "distance_km": 4.53,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP014",
+   "SMP015"
+  ],
+  "distance_km": 4.53,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP018",
+   "SMP028"
+  ],
+  "distance_km": 4.54,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP002",
+   "SMP027"
+  ],
+  "distance_km": 4.54,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP015",
+   "SMP028"
+  ],
+  "distance_km": 4.67,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP010",
+   "SMP027"
+  ],
+  "distance_km": 4.7,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP019",
+   "SMP026"
+  ],
+  "distance_km": 4.7,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP017",
+   "SMP034"
+  ],
+  "distance_km": 4.7,
+  "shared_lines": [
+   "サンプル鉄道 A線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP024",
+   "SMP026"
+  ],
+  "distance_km": 4.72,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP045",
+   "SMP046"
+  ],
+  "distance_km": 4.79,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP008",
+   "SMP038"
+  ],
+  "distance_km": 4.8,
+  "shared_lines": [
+   "サンプル鉄道 B線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP027",
+   "SMP030"
+  ],
+  "distance_km": 4.87,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP035",
+   "SMP042"
+  ],
+  "distance_km": 4.94,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP001",
+   "SMP029"
+  ],
+  "distance_km": 4.98,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP001",
+   "SMP030"
+  ],
+  "distance_km": 5.13,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP001",
+   "SMP014"
+  ],
+  "distance_km": 5.41,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP033",
+   "SMP044"
+  ],
+  "distance_km": 5.72,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP033",
+   "SMP035"
+  ],
+  "distance_km": 6.08,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP011",
+   "SMP045"
+  ],
+  "distance_km": 6.28,
+  "shared_lines": []
+ },
+ {
+  "ids": [
+   "SMP034",
+   "SMP044"
+  ],
+  "distance_km": 6.67,
+  "shared_lines": [
+   "サンプル地下鉄 C線"
+  ]
+ },
+ {
+  "ids": [
+   "SMP035",
+   "SMP046"
+  ],
+  "distance_km": 7.96,
+  "shared_lines": [
+   "サンプル地下鉄 D線"
+  ]
+ }
+]
