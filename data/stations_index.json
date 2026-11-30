@@ -29,6 +29,7 @@
   "id": "003390",
   "name": "池袋",
   "lines": [
+   "東京地下鉄 13号線副都心線",
    "東京地下鉄 4号線丸ノ内線",
    "東京地下鉄 8号線有楽町線",
    "東日本旅客鉄道 山手線",
@@ -309,6 +310,7 @@
   "name": "東京",
   "lines": [
    "東京地下鉄 4号線丸ノ内線",
+   "東日本旅客鉄道 京葉線",
    "東日本旅客鉄道 東北新幹線",
    "東日本旅客鉄道 東北線",
    "東日本旅客鉄道 東海道線",
@@ -848,6 +850,29 @@
   "child_pop_base": 5636
  },
  {
+  "id": "003522",
+  "name": "浅草",
+  "lines": [
+   "東京地下鉄 3号線銀座線",
+   "東京都 1号線浅草線",
+   "東武鉄道 伊勢崎線",
+   "首都圏新都市鉄道 常磐新線"
+  ],
+  "lon": 139.797769,
+  "lat": 35.710899,
+  "municipality_code": "13106",
+  "passengers": 222157,
+  "nursery_count": 22,
+  "kindergarten_count": 6,
+  "pediatric_clinic_count": 12,
+  "hospital_count": 2,
+  "elementary_district": "浅草小学校",
+  "flood_rank": 2,
+  "land_price": 708000,
+  "child_pop_change_pct_10y": -4.6,
+  "child_pop_base": 6622
+ },
+ {
   "id": "003756",
   "name": "日本橋",
   "lines": [
@@ -934,28 +959,6 @@
   "land_price": 1190000,
   "child_pop_change_pct_10y": 1.2,
   "child_pop_base": 2310
- },
- {
-  "id": "003522",
-  "name": "浅草",
-  "lines": [
-   "東京地下鉄 3号線銀座線",
-   "東京都 1号線浅草線",
-   "東武鉄道 伊勢崎線"
-  ],
-  "lon": 139.797769,
-  "lat": 35.710899,
-  "municipality_code": "13106",
-  "passengers": 197745,
-  "nursery_count": 22,
-  "kindergarten_count": 6,
-  "pediatric_clinic_count": 12,
-  "hospital_count": 2,
-  "elementary_district": "浅草小学校",
-  "flood_rank": 2,
-  "land_price": 708000,
-  "child_pop_change_pct_10y": -4.6,
-  "child_pop_base": 6622
  },
  {
   "id": "003505",
@@ -1693,6 +1696,27 @@
   "child_pop_base": 7249
  },
  {
+  "id": "003654",
+  "name": "両国",
+  "lines": [
+   "東京都 12号線大江戸線",
+   "東日本旅客鉄道 総武線"
+  ],
+  "lon": 139.793365,
+  "lat": 35.695765,
+  "municipality_code": "13107",
+  "passengers": 104604,
+  "nursery_count": 28,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 9,
+  "hospital_count": 4,
+  "elementary_district": "二葉小学校",
+  "flood_rank": 2,
+  "land_price": 793000,
+  "child_pop_change_pct_10y": 3.4,
+  "child_pop_base": 8021
+ },
+ {
   "id": "003248",
   "name": "京成高砂",
   "lines": [
@@ -2146,6 +2170,27 @@
   "child_pop_base": 6587
  },
  {
+  "id": "003570",
+  "name": "早稲田",
+  "lines": [
+   "東京地下鉄 5号線東西線",
+   "東京都 荒川線"
+  ],
+  "lon": 139.72219,
+  "lat": 35.70568,
+  "municipality_code": "13104",
+  "passengers": 83157,
+  "nursery_count": 26,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 14,
+  "hospital_count": 4,
+  "elementary_district": "早稲田小学校",
+  "flood_rank": 0,
+  "land_price": 1094500,
+  "child_pop_change_pct_10y": 5.9,
+  "child_pop_base": 6234
+ },
+ {
   "id": "003810",
   "name": "溜池山王",
   "lines": [
@@ -2288,26 +2333,6 @@
   "land_price": 659000,
   "child_pop_change_pct_10y": 4.3,
   "child_pop_base": 7182
- },
- {
-  "id": "003570",
-  "name": "早稲田",
-  "lines": [
-   "東京地下鉄 5号線東西線"
-  ],
-  "lon": 139.72219,
-  "lat": 35.70568,
-  "municipality_code": "13104",
-  "passengers": 79978,
-  "nursery_count": 26,
-  "kindergarten_count": 7,
-  "pediatric_clinic_count": 14,
-  "hospital_count": 4,
-  "elementary_district": "早稲田小学校",
-  "flood_rank": 0,
-  "land_price": 1094500,
-  "child_pop_change_pct_10y": 5.9,
-  "child_pop_base": 6234
  },
  {
   "id": "003199",
@@ -2654,26 +2679,6 @@
   "land_price": 820250,
   "child_pop_change_pct_10y": -2.9,
   "child_pop_base": 8327
- },
- {
-  "id": "003654",
-  "name": "両国",
-  "lines": [
-   "東日本旅客鉄道 総武線"
-  ],
-  "lon": 139.793365,
-  "lat": 35.695765,
-  "municipality_code": "13107",
-  "passengers": 72096,
-  "nursery_count": 28,
-  "kindergarten_count": 4,
-  "pediatric_clinic_count": 9,
-  "hospital_count": 4,
-  "elementary_district": "二葉小学校",
-  "flood_rank": 2,
-  "land_price": 793000,
-  "child_pop_change_pct_10y": 3.4,
-  "child_pop_base": 8021
  },
  {
   "id": "003941",
@@ -5156,26 +5161,6 @@
   "child_pop_base": 5856
  },
  {
-  "id": "003646",
-  "name": "両国",
-  "lines": [
-   "東京都 12号線大江戸線"
-  ],
-  "lon": 139.797442,
-  "lat": 35.696776,
-  "municipality_code": "13107",
-  "passengers": 32508,
-  "nursery_count": 34,
-  "kindergarten_count": 5,
-  "pediatric_clinic_count": 5,
-  "hospital_count": 5,
-  "elementary_district": "二葉小学校",
-  "flood_rank": 2,
-  "land_price": 757250,
-  "child_pop_change_pct_10y": 4.1,
-  "child_pop_base": 8427
- },
- {
   "id": "003945",
   "name": "梅ヶ丘",
   "lines": [
@@ -6358,26 +6343,6 @@
   "land_price": 798500,
   "child_pop_change_pct_10y": 4.8,
   "child_pop_base": 10800
- },
- {
-  "id": "003502",
-  "name": "浅草",
-  "lines": [
-   "首都圏新都市鉄道 常磐新線"
-  ],
-  "lon": 139.792464,
-  "lat": 35.713922,
-  "municipality_code": "13106",
-  "passengers": 24412,
-  "nursery_count": 27,
-  "kindergarten_count": 8,
-  "pediatric_clinic_count": 20,
-  "hospital_count": 2,
-  "elementary_district": "金竜小学校",
-  "flood_rank": 3,
-  "land_price": null,
-  "child_pop_change_pct_10y": -2.0,
-  "child_pop_base": 7807
  },
  {
   "id": "003359",
@@ -9322,26 +9287,6 @@
   "child_pop_base": 5973
  },
  {
-  "id": "003514",
-  "name": "早稲田",
-  "lines": [
-   "東京都 荒川線"
-  ],
-  "lon": 139.719036,
-  "lat": 35.711883,
-  "municipality_code": "13104",
-  "passengers": 3179,
-  "nursery_count": 23,
-  "kindergarten_count": 7,
-  "pediatric_clinic_count": 11,
-  "hospital_count": 1,
-  "elementary_district": "戸塚第一小学校",
-  "flood_rank": 2,
-  "land_price": 1069143,
-  "child_pop_change_pct_10y": 15.2,
-  "child_pop_base": 5876
- },
- {
   "id": "003915",
   "name": "松原",
   "lines": [
@@ -9862,26 +9807,6 @@
   "child_pop_base": 7407
  },
  {
-  "id": "003379",
-  "name": "池袋",
-  "lines": [
-   "東京地下鉄 13号線副都心線"
-  ],
-  "lon": 139.707727,
-  "lat": 35.731481,
-  "municipality_code": "13116",
-  "passengers": null,
-  "nursery_count": 20,
-  "kindergarten_count": 5,
-  "pediatric_clinic_count": 18,
-  "hospital_count": 7,
-  "elementary_district": "池袋第三小学校",
-  "flood_rank": 0,
-  "land_price": 965400,
-  "child_pop_change_pct_10y": 17.9,
-  "child_pop_base": 4832
- },
- {
   "id": "004261",
   "name": "多摩川",
   "lines": [
@@ -9903,26 +9828,6 @@
   "child_pop_base": 3849
  },
  {
-  "id": "003785",
-  "name": "東京",
-  "lines": [
-   "東日本旅客鉄道 京葉線"
-  ],
-  "lon": 139.765255,
-  "lat": 35.677675,
-  "municipality_code": "13101",
-  "passengers": null,
-  "nursery_count": 8,
-  "kindergarten_count": 1,
-  "pediatric_clinic_count": 10,
-  "hospital_count": 0,
-  "elementary_district": "千代田小学校",
-  "flood_rank": 2,
-  "land_price": null,
-  "child_pop_change_pct_10y": 43.5,
-  "child_pop_base": 669
- },
- {
   "id": "003524",
   "name": "とうきょうスカイツリー",
   "lines": [
@@ -9941,45 +9846,5 @@
   "land_price": 696250,
   "child_pop_change_pct_10y": 0.7,
   "child_pop_base": 6540
- },
- {
-  "id": "003497",
-  "name": "上野動物園西園",
-  "lines": [
-   "東京都 上野懸垂線"
-  ],
-  "lon": 139.769697,
-  "lat": 35.714305,
-  "municipality_code": "13106",
-  "passengers": null,
-  "nursery_count": 14,
-  "kindergarten_count": 2,
-  "pediatric_clinic_count": 6,
-  "hospital_count": 3,
-  "elementary_district": "忍岡小学校",
-  "flood_rank": 0,
-  "land_price": 1421250,
-  "child_pop_change_pct_10y": -0.8,
-  "child_pop_base": 3262
- },
- {
-  "id": "003488",
-  "name": "上野動物園東園",
-  "lines": [
-   "東京都 上野懸垂線"
-  ],
-  "lon": 139.770083,
-  "lat": 35.715751,
-  "municipality_code": "13106",
-  "passengers": null,
-  "nursery_count": 14,
-  "kindergarten_count": 3,
-  "pediatric_clinic_count": 7,
-  "hospital_count": 3,
-  "elementary_district": "忍岡小学校",
-  "flood_rank": 0,
-  "land_price": 1421250,
-  "child_pop_change_pct_10y": -2.4,
-  "child_pop_base": 3181
  }
 ]

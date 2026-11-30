@@ -2,13 +2,14 @@
  "id": "003654",
  "name": "両国",
  "lines": [
+  "東京都 12号線大江戸線",
   "東日本旅客鉄道 総武線"
  ],
  "lon": 139.793365,
  "lat": 35.695765,
  "passengers": {
   "year": 2024,
-  "count": 72096
+  "count": 104604
  },
  "municipality_code": "13107",
  "radius_m": 1000,
