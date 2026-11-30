@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.name}｜東京23区の駅ごとの保育園・小児科・浸水リスク`, template: `%s｜${SITE.name}` },
   description: SITE.description,
+  robots: IS_SAMPLE || !SITE.allowIndex ? { index: false, follow: false } : undefined,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

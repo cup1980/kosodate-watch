@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { METRICS, rank } from "@/lib/data";
-import { num } from "@/lib/format";
+import { lineLabel, num } from "@/lib/format";
 
 export const dynamicParams = false;
 
@@ -49,8 +49,8 @@ export default async function RankingPage({ params }: { params: Promise<{ metric
             {rows.map((r, i) => (
               <tr key={r.station.id}>
                 <td className="num">{i + 1}</td>
-                <td><Link href={`/station/${r.station.id}/`}>{r.station.name}駅</Link></td>
-                <td>{r.station.lines.join("、")}</td>
+                <td className="nowrap"><Link href={`/station/${r.station.id}/`}>{r.station.name}駅</Link></td>
+                <td>{r.station.lines.map(lineLabel).join(" / ")}</td>
                 <td className="num">{num(r.value, 1)}{m.unit}</td>
               </tr>
             ))}

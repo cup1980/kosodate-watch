@@ -17,6 +17,7 @@ export type StationIndex = {
   flood_rank: number;
   land_price: number | null;
   child_pop_change_pct_10y: number | null;
+  child_pop_base?: number | null;
 };
 
 export type Municipal = {
@@ -115,6 +116,9 @@ export type Metric = {
   unit: string;
 };
 
+// 子ども人口の増減率ランキングに載せる最低人数（母数が小さいと率が極端になるため）
+export const MIN_CHILD_BASE = 2000;
+
 export const METRICS: Metric[] = [
   {
     slug: "nursery",
@@ -135,8 +139,8 @@ export const METRICS: Metric[] = [
   {
     slug: "child-growth",
     title: "子どもが増える駅",
-    lead: "駅から半径1kmの0〜14歳人口の、10年後の推計増減率が高い順です。",
-    value: (s) => s.child_pop_change_pct_10y,
+    lead: `駅から半径1kmの0〜14歳人口の10年後の推計増減率が高い順です。もともと子どもが少ない都心の駅で率が極端にならないよう、現在の0〜14歳人口が${MIN_CHILD_BASE.toLocaleString()}人以上の駅に限っています。`,
+    value: (s) => ((s.child_pop_base ?? 0) >= MIN_CHILD_BASE ? s.child_pop_change_pct_10y : null),
     order: "desc",
     unit: "%",
   },

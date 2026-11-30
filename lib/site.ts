@@ -5,6 +5,8 @@ export const SITE = {
     "東京23区の駅ごとに、徒歩圏（半径1km）の保育園・幼稚園・小児科の数、浸水リスク、地価、将来の子ども人口を公的データで比較できます。",
   url: process.env.SITE_URL ?? "https://example.com",
   radiusLabel: "駅から半径1km",
+  // 公開準備が整うまで検索エンジンに載せない。Vercelの環境変数 ALLOW_INDEX=1 で解除
+  allowIndex: process.env.ALLOW_INDEX === "1",
 };
 
 // 不動産情報ライブラリ API 利用規約 第7条で必須のクレジット表示

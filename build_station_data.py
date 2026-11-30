@@ -376,6 +376,7 @@ def main(argv: list[str] | None = None, client: ReinfolibClient | None = None) -
                 "flood_rank": s["risk"]["flood_depth_rank_at_station"],
                 "land_price": s["land_price"]["residential_avg_yen_m2"],
                 "child_pop_change_pct_10y": s["child_population"]["change_pct_10y"],
+                "child_pop_base": s["child_population"]["years"].get(str(s["child_population"].get("base_year")), None),
             }
         )
         if i % 50 == 0:

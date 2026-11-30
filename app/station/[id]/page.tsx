@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import MetricCard from "@/components/MetricCard";
 import { getStation, getStations, pairSlug, pairsFor } from "@/lib/data";
-import { floodLabel, num, signed } from "@/lib/format";
+import { floodLabel, lineLabel, num, signed } from "@/lib/format";
 import { SITE } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -61,7 +61,7 @@ export default async function StationPage({ params }: { params: Promise<{ id: st
       </p>
       <ul className="tags">
         {s.lines.map((l) => (
-          <li key={l}>{l}</li>
+          <li key={l}>{lineLabel(l)}</li>
         ))}
       </ul>
 
@@ -96,13 +96,21 @@ export default async function StationPage({ params }: { params: Promise<{ id: st
           label={`住宅地の平均地価（${s.land_price.year}年）`}
           value={num(s.land_price.residential_avg_yen_m2)}
           unit="円/㎡"
-          note={`地点数 ${s.land_price.points}・前年比 ${signed(s.land_price.yoy_avg_pct)}%`}
+          note={
+            s.land_price.points === 0
+              ? "半径1km内に住宅地の地価調査地点がありません"
+              : `地点数 ${s.land_price.points}・前年比 ${signed(s.land_price.yoy_avg_pct)}%`
+          }
         />
         <MetricCard
           label={`0〜14歳人口の増減（${cp.base_year ?? "—"}→${cp.target_year ?? "—"}年）`}
           value={signed(cp.change_pct_10y)}
           unit="%"
-          note="250mメッシュ別将来推計人口を半径1kmで合算"
+          note={
+            cp.base_year && cp.target_year
+              ? `${num(cp.years[String(cp.base_year)])}人→${num(cp.years[String(cp.target_year)])}人（250mメッシュ別将来推計人口を半径1kmで合算）`
+              : "250mメッシュ別将来推計人口を半径1kmで合算"
+          }
         />
       </div>
 

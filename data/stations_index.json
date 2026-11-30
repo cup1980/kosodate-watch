@@ -22,7 +22,8 @@
   "elementary_district": "神南小学校",
   "flood_rank": 2,
   "land_price": 2088750,
-  "child_pop_change_pct_10y": -3.8
+  "child_pop_change_pct_10y": -3.8,
+  "child_pop_base": 2596
  },
  {
   "id": "003390",
@@ -46,7 +47,8 @@
   "elementary_district": "南池袋小学校",
   "flood_rank": 0,
   "land_price": 1004333,
-  "child_pop_change_pct_10y": 11.4
+  "child_pop_change_pct_10y": 11.4,
+  "child_pop_base": 4874
  },
  {
   "id": "003700",
@@ -71,7 +73,8 @@
   "elementary_district": "大久保小学校",
   "flood_rank": 0,
   "land_price": 1530000,
-  "child_pop_change_pct_10y": 19.8
+  "child_pop_change_pct_10y": 19.8,
+  "child_pop_base": 1550
  },
  {
   "id": "003260",
@@ -94,7 +97,8 @@
   "elementary_district": "千寿常東小学校",
   "flood_rank": 4,
   "land_price": 787200,
-  "child_pop_change_pct_10y": 4.3
+  "child_pop_change_pct_10y": 4.3,
+  "child_pop_base": 4566
  },
  {
   "id": "004095",
@@ -116,7 +120,8 @@
   "elementary_district": "港南小学校",
   "flood_rank": 2,
   "land_price": 2102500,
-  "child_pop_change_pct_10y": -11.1
+  "child_pop_change_pct_10y": -11.1,
+  "child_pop_base": 4997
  },
  {
   "id": "003508",
@@ -137,7 +142,8 @@
   "elementary_district": "戸塚第二小学校",
   "flood_rank": 0,
   "land_price": 1138250,
-  "child_pop_change_pct_10y": 5.7
+  "child_pop_change_pct_10y": 5.7,
+  "child_pop_base": 5404
  },
  {
   "id": "003872",
@@ -159,7 +165,8 @@
   "elementary_district": "御成門小学校",
   "flood_rank": 0,
   "land_price": null,
-  "child_pop_change_pct_10y": 40.7
+  "child_pop_change_pct_10y": 40.7,
+  "child_pop_base": 1542
  },
  {
   "id": "003624",
@@ -181,7 +188,8 @@
   "elementary_district": "和泉小学校",
   "flood_rank": 2,
   "land_price": null,
-  "child_pop_change_pct_10y": 8.3
+  "child_pop_change_pct_10y": 8.3,
+  "child_pop_base": 5482
  },
  {
   "id": "004072",
@@ -203,7 +211,8 @@
   "elementary_district": null,
   "flood_rank": 1,
   "land_price": 2030000,
-  "child_pop_change_pct_10y": -6.7
+  "child_pop_change_pct_10y": -6.7,
+  "child_pop_base": 7277
  },
  {
   "id": "003526",
@@ -225,7 +234,8 @@
   "elementary_district": "業平小学校",
   "flood_rank": 2,
   "land_price": 603429,
-  "child_pop_change_pct_10y": -0.9
+  "child_pop_change_pct_10y": -0.9,
+  "child_pop_base": 7627
  },
  {
   "id": "004330",
@@ -246,7 +256,8 @@
   "elementary_district": "相生小学校",
   "flood_rank": 2,
   "land_price": 602778,
-  "child_pop_change_pct_10y": 11.5
+  "child_pop_change_pct_10y": 11.5,
+  "child_pop_base": 5812
  },
  {
   "id": "003568",
@@ -266,7 +277,8 @@
   "elementary_district": "桃園第二小学校",
   "flood_rank": 0,
   "land_price": 948667,
-  "child_pop_change_pct_10y": 3.8
+  "child_pop_change_pct_10y": 3.8,
+  "child_pop_base": 5961
  },
  {
   "id": "003719",
@@ -289,7 +301,8 @@
   "elementary_district": "千代田小学校",
   "flood_rank": 1,
   "land_price": null,
-  "child_pop_change_pct_10y": 21.1
+  "child_pop_change_pct_10y": 21.1,
+  "child_pop_base": 474
  },
  {
   "id": "003766",
@@ -313,7 +326,8 @@
   "elementary_district": "千代田小学校",
   "flood_rank": 1,
   "land_price": null,
-  "child_pop_change_pct_10y": 40.5
+  "child_pop_change_pct_10y": 40.5,
+  "child_pop_base": 388
  },
  {
   "id": "003795",
@@ -333,7 +347,8 @@
   "elementary_district": "千代田小学校",
   "flood_rank": 2,
   "land_price": null,
-  "child_pop_change_pct_10y": 47.7
+  "child_pop_change_pct_10y": 47.7,
+  "child_pop_base": 455
  },
  {
   "id": "003214",
@@ -353,7 +368,8 @@
   "elementary_district": "綾瀬小学校",
   "flood_rank": 3,
   "land_price": 639917,
-  "child_pop_change_pct_10y": 5.2
+  "child_pop_change_pct_10y": 5.2,
+  "child_pop_base": 5639
  },
  {
   "id": "004014",
@@ -373,7 +389,8 @@
   "elementary_district": "中目黒小学校",
   "flood_rank": 2,
   "land_price": 1904000,
-  "child_pop_change_pct_10y": -6.7
+  "child_pop_change_pct_10y": -6.7,
+  "child_pop_base": 6053
  },
  {
   "id": "004110",
@@ -394,7 +411,8 @@
   "elementary_district": null,
   "flood_rank": 3,
   "land_price": 1740000,
-  "child_pop_change_pct_10y": -7.0
+  "child_pop_change_pct_10y": -7.0,
+  "child_pop_base": 8187
  },
  {
   "id": "004197",
@@ -415,7 +433,8 @@
   "elementary_district": null,
   "flood_rank": 0,
   "land_price": 926750,
-  "child_pop_change_pct_10y": -1.9
+  "child_pop_change_pct_10y": -1.9,
+  "child_pop_base": 8020
  },
  {
   "id": "003991",
@@ -435,6 +454,7 @@
   "elementary_district": "長谷戸小学校",
   "flood_rank": 1,
   "land_price": 2002000,
-  "child_pop_change_pct_10y": -1.1
+  "child_pop_change_pct_10y": -1.1,
+  "child_pop_base": 5814
  }
 ]
