@@ -1,0 +1,73 @@
+{
+ "id": "004072",
+ "name": "目黒",
+ "lines": [
+  "東京地下鉄 7号線南北線",
+  "東京都 6号線三田線",
+  "東急電鉄 目黒線",
+  "東日本旅客鉄道 山手線"
+ ],
+ "lon": 139.715704,
+ "lat": 35.632589,
+ "passengers": {
+  "year": 2024,
+  "count": 565824
+ },
+ "municipality_code": "13109",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 34,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 17,
+  "hospital_count": 1,
+  "elementary_district": null
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 1,
+  "landslide": {
+   "zones_within_radius": 57
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 2030000,
+  "yoy_avg_pct": 14.12,
+  "points": 8
+ },
+ "child_population": {
+  "years": {
+   "2025": 7277,
+   "2030": 7146,
+   "2035": 6787,
+   "2040": 6776,
+   "2045": 6893,
+   "2050": 6993,
+   "2055": 6801,
+   "2060": 6480,
+   "2065": 6102,
+   "2070": 5962
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -6.7
+ },
+ "municipal": {
+  "name": "品川区",
+  "preschool_population": "17355",
+  "childcare_users": "11279",
+  "childcare_rate_pct": "65.0",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}
