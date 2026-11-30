@@ -1,0 +1,71 @@
+{
+ "id": "003556",
+ "name": "新御徒町",
+ "lines": [
+  "東京都 12号線大江戸線",
+  "首都圏新都市鉄道 常磐新線"
+ ],
+ "lon": 139.782132,
+ "lat": 35.706944,
+ "passengers": {
+  "year": 2024,
+  "count": 84215
+ },
+ "municipality_code": "13106",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 26,
+  "kindergarten_count": 5,
+  "pediatric_clinic_count": 14,
+  "hospital_count": 3,
+  "elementary_district": "蔵前小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": null,
+  "yoy_avg_pct": null,
+  "points": 0
+ },
+ "child_population": {
+  "years": {
+   "2025": 7165,
+   "2030": 7309,
+   "2035": 7019,
+   "2040": 6808,
+   "2045": 6689,
+   "2050": 6624,
+   "2055": 6474,
+   "2060": 6270,
+   "2065": 6017,
+   "2070": 5869
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -2.0
+ },
+ "municipal": {
+  "name": "台東区",
+  "preschool_population": "6644",
+  "childcare_users": "3946",
+  "childcare_rate_pct": "59.4",
+  "waiting_children": "5",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

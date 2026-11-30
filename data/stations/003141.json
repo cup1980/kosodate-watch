@@ -1,0 +1,71 @@
+{
+ "id": "003141",
+ "name": "赤羽岩淵",
+ "lines": [
+  "埼玉高速鉄道 埼玉高速鉄道線",
+  "東京地下鉄 7号線南北線"
+ ],
+ "lon": 139.722126,
+ "lat": 35.783354,
+ "passengers": {
+  "year": 2024,
+  "count": 94035
+ },
+ "municipality_code": "13117",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 16,
+  "kindergarten_count": 6,
+  "pediatric_clinic_count": 13,
+  "hospital_count": 4,
+  "elementary_district": "赤羽小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 3,
+  "landslide": {
+   "zones_within_radius": 45
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 992571,
+  "yoy_avg_pct": 12.6,
+  "points": 7
+ },
+ "child_population": {
+  "years": {
+   "2025": 4080,
+   "2030": 4103,
+   "2035": 4093,
+   "2040": 4071,
+   "2045": 3999,
+   "2050": 3896,
+   "2055": 3686,
+   "2060": 3501,
+   "2065": 3347,
+   "2070": 3308
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 0.3
+ },
+ "municipal": {
+  "name": "北区",
+  "preschool_population": "12927",
+  "childcare_users": "8958",
+  "childcare_rate_pct": "69.3",
+  "waiting_children": "103",
+  "waiting_children_prev_year": "18",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": "003194",
+ "name": "東武練馬",
+ "lines": [
+  "東武鉄道 東上本線"
+ ],
+ "lon": 139.662538,
+ "lat": 35.768661,
+ "passengers": {
+  "year": 2024,
+  "count": 56181
+ },
+ "municipality_code": "13120",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 15,
+  "kindergarten_count": 2,
+  "pediatric_clinic_count": 0,
+  "hospital_count": 5,
+  "elementary_district": "北野小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 35
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 506714,
+  "yoy_avg_pct": 7.47,
+  "points": 7
+ },
+ "child_population": {
+  "years": {
+   "2025": 5704,
+   "2030": 5715,
+   "2035": 5825,
+   "2040": 5833,
+   "2045": 5716,
+   "2050": 5498,
+   "2055": 5171,
+   "2060": 4908,
+   "2065": 4710,
+   "2070": 4658
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 2.1
+ },
+ "municipal": {
+  "name": "練馬区",
+  "preschool_population": "29980",
+  "childcare_users": "18597",
+  "childcare_rate_pct": "62.0",
+  "waiting_children": "21",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "003704",
+ "name": "住吉",
+ "lines": [
+  "東京地下鉄 11号線半蔵門線",
+  "東京都 10号線新宿線"
+ ],
+ "lon": 139.815702,
+ "lat": 35.688829,
+ "passengers": {
+  "year": 2024,
+  "count": 74853
+ },
+ "municipality_code": "13108",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 33,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 10,
+  "hospital_count": 3,
+  "elementary_district": "毛利小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 752833,
+  "yoy_avg_pct": 13.0,
+  "points": 6
+ },
+ "child_population": {
+  "years": {
+   "2025": 8749,
+   "2030": 9373,
+   "2035": 9320,
+   "2040": 8865,
+   "2045": 8372,
+   "2050": 8101,
+   "2055": 7983,
+   "2060": 7961,
+   "2065": 7816,
+   "2070": 7653
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 6.5
+ },
+ "municipal": {
+  "name": "江東区",
+  "preschool_population": "21470",
+  "childcare_users": "14835",
+  "childcare_rate_pct": "69.1",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

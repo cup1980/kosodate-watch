@@ -1,0 +1,71 @@
+{
+ "id": "003549",
+ "name": "東中野",
+ "lines": [
+  "東京都 12号線大江戸線",
+  "東日本旅客鉄道 中央線"
+ ],
+ "lon": 139.684167,
+ "lat": 35.706804,
+ "passengers": {
+  "year": 2024,
+  "count": 92396
+ },
+ "municipality_code": "13114",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 30,
+  "kindergarten_count": 9,
+  "pediatric_clinic_count": 20,
+  "hospital_count": 0,
+  "elementary_district": "白桜小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 17
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 918750,
+  "yoy_avg_pct": 10.23,
+  "points": 8
+ },
+ "child_population": {
+  "years": {
+   "2025": 6890,
+   "2030": 7208,
+   "2035": 7253,
+   "2040": 7136,
+   "2045": 7000,
+   "2050": 6815,
+   "2055": 6369,
+   "2060": 5963,
+   "2065": 5625,
+   "2070": 5535
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 5.3
+ },
+ "municipal": {
+  "name": "中野区",
+  "preschool_population": "10891",
+  "childcare_users": "7141",
+  "childcare_rate_pct": "65.6",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": "003477",
+ "name": "京成曳舟",
+ "lines": [
+  "京成電鉄 押上線"
+ ],
+ "lon": 139.820294,
+ "lat": 35.718643,
+ "passengers": {
+  "year": 2024,
+  "count": 19929
+ },
+ "municipality_code": "13107",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 32,
+  "kindergarten_count": 6,
+  "pediatric_clinic_count": 1,
+  "hospital_count": 5,
+  "elementary_district": "曳舟小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 3,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 507400,
+  "yoy_avg_pct": 12.34,
+  "points": 5
+ },
+ "child_population": {
+  "years": {
+   "2025": 7185,
+   "2030": 7016,
+   "2035": 6998,
+   "2040": 7324,
+   "2045": 7482,
+   "2050": 7322,
+   "2055": 6800,
+   "2060": 6276,
+   "2065": 5940,
+   "2070": 5930
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -2.6
+ },
+ "municipal": {
+  "name": "墨田区",
+  "preschool_population": "10334",
+  "childcare_users": "6833",
+  "childcare_rate_pct": "66.1",
+  "waiting_children": "17",
+  "waiting_children_prev_year": "5",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

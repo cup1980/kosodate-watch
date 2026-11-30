@@ -1,0 +1,70 @@
+{
+ "id": "003969",
+ "name": "広尾",
+ "lines": [
+  "東京地下鉄 2号線日比谷線"
+ ],
+ "lon": 139.722211,
+ "lat": 35.651508,
+ "passengers": {
+  "year": 2024,
+  "count": 58660
+ },
+ "municipality_code": "13103",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 28,
+  "kindergarten_count": 13,
+  "pediatric_clinic_count": 17,
+  "hospital_count": 4,
+  "elementary_district": "臨川小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 56
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 2721818,
+  "yoy_avg_pct": 15.0,
+  "points": 11
+ },
+ "child_population": {
+  "years": {
+   "2025": 7802,
+   "2030": 7439,
+   "2035": 7688,
+   "2040": 8379,
+   "2045": 8779,
+   "2050": 8688,
+   "2055": 8094,
+   "2060": 7514,
+   "2065": 7187,
+   "2070": 7282
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -1.5
+ },
+ "municipal": {
+  "name": "港区",
+  "preschool_population": "12923",
+  "childcare_users": "7762",
+  "childcare_rate_pct": "60.1",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

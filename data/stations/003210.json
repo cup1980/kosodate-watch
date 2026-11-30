@@ -1,0 +1,70 @@
+{
+ "id": "003210",
+ "name": "東十条",
+ "lines": [
+  "東日本旅客鉄道 東北線"
+ ],
+ "lon": 139.726696,
+ "lat": 35.763891,
+ "passengers": {
+  "year": 2024,
+  "count": 45690
+ },
+ "municipality_code": "13117",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 21,
+  "kindergarten_count": 5,
+  "pediatric_clinic_count": 20,
+  "hospital_count": 3,
+  "elementary_district": "東十条小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 45
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 650778,
+  "yoy_avg_pct": 11.21,
+  "points": 9
+ },
+ "child_population": {
+  "years": {
+   "2025": 6767,
+   "2030": 6875,
+   "2035": 6718,
+   "2040": 6584,
+   "2045": 6406,
+   "2050": 6232,
+   "2055": 5951,
+   "2060": 5711,
+   "2065": 5482,
+   "2070": 5377
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -0.7
+ },
+ "municipal": {
+  "name": "北区",
+  "preschool_population": "12927",
+  "childcare_users": "8958",
+  "childcare_rate_pct": "69.3",
+  "waiting_children": "103",
+  "waiting_children_prev_year": "18",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": "003767",
+ "name": "千駄ヶ谷",
+ "lines": [
+  "東日本旅客鉄道 中央線"
+ ],
+ "lon": 139.711525,
+ "lat": 35.681196,
+ "passengers": {
+  "year": 2024,
+  "count": 34572
+ },
+ "municipality_code": "13113",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 13,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 6,
+  "hospital_count": 5,
+  "elementary_district": "鳩森小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 2
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 1610000,
+  "yoy_avg_pct": 11.67,
+  "points": 6
+ },
+ "child_population": {
+  "years": {
+   "2025": 2545,
+   "2030": 2528,
+   "2035": 2496,
+   "2040": 2579,
+   "2045": 2643,
+   "2050": 2608,
+   "2055": 2435,
+   "2060": 2255,
+   "2065": 2125,
+   "2070": 2107
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -1.9
+ },
+ "municipal": {
+  "name": "渋谷区",
+  "preschool_population": "8567",
+  "childcare_users": "4904",
+  "childcare_rate_pct": "57.2",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

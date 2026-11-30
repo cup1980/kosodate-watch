@@ -1,0 +1,70 @@
+{
+ "id": "003254",
+ "name": "荒川遊園地前",
+ "lines": [
+  "東京都 荒川線"
+ ],
+ "lon": 139.757488,
+ "lat": 35.750657,
+ "passengers": {
+  "year": 2024,
+  "count": 2207
+ },
+ "municipality_code": "13118",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 20,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 13,
+  "hospital_count": 2,
+  "elementary_district": null
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 3,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 594500,
+  "yoy_avg_pct": 9.77,
+  "points": 4
+ },
+ "child_population": {
+  "years": {
+   "2025": 5153,
+   "2030": 5067,
+   "2035": 5129,
+   "2040": 5313,
+   "2045": 5347,
+   "2050": 5217,
+   "2055": 4898,
+   "2060": 4621,
+   "2065": 4438,
+   "2070": 4425
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -0.5
+ },
+ "municipal": {
+  "name": "荒川区",
+  "preschool_population": "7924",
+  "childcare_users": "5760",
+  "childcare_rate_pct": "72.7",
+  "waiting_children": "14",
+  "waiting_children_prev_year": "11",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

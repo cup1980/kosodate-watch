@@ -1,0 +1,70 @@
+{
+ "id": "003573",
+ "name": "高円寺",
+ "lines": [
+  "東日本旅客鉄道 中央線"
+ ],
+ "lon": 139.649706,
+ "lat": 35.705332,
+ "passengers": {
+  "year": 2024,
+  "count": 95432
+ },
+ "municipality_code": "13115",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 27,
+  "kindergarten_count": 6,
+  "pediatric_clinic_count": 15,
+  "hospital_count": 3,
+  "elementary_district": "高円寺小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 757600,
+  "yoy_avg_pct": 9.16,
+  "points": 10
+ },
+ "child_population": {
+  "years": {
+   "2025": 6134,
+   "2030": 6879,
+   "2035": 7264,
+   "2040": 6654,
+   "2045": 6118,
+   "2050": 5771,
+   "2055": 5585,
+   "2060": 5492,
+   "2065": 5383,
+   "2070": 5264
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 18.4
+ },
+ "municipal": {
+  "name": "杉並区",
+  "preschool_population": "21367",
+  "childcare_users": "14197",
+  "childcare_rate_pct": "66.4",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

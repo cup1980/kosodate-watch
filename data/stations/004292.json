@@ -1,0 +1,70 @@
+{
+ "id": "004292",
+ "name": "久が原",
+ "lines": [
+  "東急電鉄 池上線"
+ ],
+ "lon": 139.685669,
+ "lat": 35.579447,
+ "passengers": {
+  "year": 2024,
+  "count": 15640
+ },
+ "municipality_code": "13111",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 30,
+  "kindergarten_count": 5,
+  "pediatric_clinic_count": 14,
+  "hospital_count": 0,
+  "elementary_district": "東調布第三小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 23
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 638750,
+  "yoy_avg_pct": 6.78,
+  "points": 8
+ },
+ "child_population": {
+  "years": {
+   "2025": 6207,
+   "2030": 5679,
+   "2035": 5530,
+   "2040": 5801,
+   "2045": 5988,
+   "2050": 5921,
+   "2055": 5556,
+   "2060": 5123,
+   "2065": 4798,
+   "2070": 4711
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -10.9
+ },
+ "municipal": {
+  "name": "大田区",
+  "preschool_population": "26009",
+  "childcare_users": "16499",
+  "childcare_rate_pct": "63.4",
+  "waiting_children": "48",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

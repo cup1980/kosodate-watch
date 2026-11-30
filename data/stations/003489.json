@@ -1,0 +1,70 @@
+{
+ "id": "003489",
+ "name": "新井薬師前",
+ "lines": [
+  "西武鉄道 新宿線"
+ ],
+ "lon": 139.672601,
+ "lat": 35.715786,
+ "passengers": {
+  "year": 2024,
+  "count": 19709
+ },
+ "municipality_code": "13114",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 27,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 11,
+  "hospital_count": 2,
+  "elementary_district": "令和小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 1,
+  "landslide": {
+   "zones_within_radius": 30
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 772100,
+  "yoy_avg_pct": 9.43,
+  "points": 10
+ },
+ "child_population": {
+  "years": {
+   "2025": 5949,
+   "2030": 6097,
+   "2035": 6247,
+   "2040": 6218,
+   "2045": 6115,
+   "2050": 5907,
+   "2055": 5496,
+   "2060": 5129,
+   "2065": 4853,
+   "2070": 4783
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 5.0
+ },
+ "municipal": {
+  "name": "中野区",
+  "preschool_population": "10891",
+  "childcare_users": "7141",
+  "childcare_rate_pct": "65.6",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

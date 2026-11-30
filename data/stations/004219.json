@@ -1,0 +1,71 @@
+{
+ "id": "004219",
+ "name": "旗の台",
+ "lines": [
+  "東急電鉄 大井町線",
+  "東急電鉄 池上線"
+ ],
+ "lon": 139.702771,
+ "lat": 35.605027,
+ "passengers": {
+  "year": 2024,
+  "count": 39338
+ },
+ "municipality_code": "13109",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 33,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 21,
+  "hospital_count": 4,
+  "elementary_district": null
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 857667,
+  "yoy_avg_pct": 9.42,
+  "points": 9
+ },
+ "child_population": {
+  "years": {
+   "2025": 8118,
+   "2030": 8218,
+   "2035": 8564,
+   "2040": 8755,
+   "2045": 8693,
+   "2050": 8427,
+   "2055": 7907,
+   "2060": 7497,
+   "2065": 7222,
+   "2070": 7225
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 5.5
+ },
+ "municipal": {
+  "name": "品川区",
+  "preschool_population": "17355",
+  "childcare_users": "11279",
+  "childcare_rate_pct": "65.0",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "id": "003555",
+ "name": "御徒町",
+ "lines": [
+  "東日本旅客鉄道 東北線"
+ ],
+ "lon": 139.774718,
+ "lat": 35.707196,
+ "passengers": {
+  "year": 2024,
+  "count": 125968
+ },
+ "municipality_code": "13106",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 22,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 16,
+  "hospital_count": 4,
+  "elementary_district": "黒門小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 11
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 2120000,
+  "yoy_avg_pct": 16.35,
+  "points": 2
+ },
+ "child_population": {
+  "years": {
+   "2025": 4793,
+   "2030": 5144,
+   "2035": 4966,
+   "2040": 4727,
+   "2045": 4513,
+   "2050": 4413,
+   "2055": 4328,
+   "2060": 4287,
+   "2065": 4169,
+   "2070": 4078
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 3.6
+ },
+ "municipal": {
+  "name": "台東区",
+  "preschool_population": "6644",
+  "childcare_users": "3946",
+  "childcare_rate_pct": "59.4",
+  "waiting_children": "5",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

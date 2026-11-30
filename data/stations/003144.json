@@ -1,0 +1,70 @@
+{
+ "id": "003144",
+ "name": "西新井大師西",
+ "lines": [
+  "東京都 日暮里・舎人ライナー"
+ ],
+ "lon": 139.770126,
+ "lat": 35.781144,
+ "passengers": {
+  "year": 2024,
+  "count": 12405
+ },
+ "municipality_code": "13121",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 19,
+  "kindergarten_count": 2,
+  "pediatric_clinic_count": 13,
+  "hospital_count": 7,
+  "elementary_district": "鹿浜五色桜小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 345333,
+  "yoy_avg_pct": 5.84,
+  "points": 6
+ },
+ "child_population": {
+  "years": {
+   "2025": 3796,
+   "2030": 3884,
+   "2035": 3967,
+   "2040": 3946,
+   "2045": 3801,
+   "2050": 3608,
+   "2055": 3405,
+   "2060": 3273,
+   "2065": 3184,
+   "2070": 3143
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 4.5
+ },
+ "municipal": {
+  "name": "足立区",
+  "preschool_population": "23034",
+  "childcare_users": "14199",
+  "childcare_rate_pct": "61.6",
+  "waiting_children": "106",
+  "waiting_children_prev_year": "7",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

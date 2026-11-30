@@ -1,0 +1,70 @@
+{
+ "id": "004128",
+ "name": "東京国際クルーズターミナル",
+ "lines": [
+  "ゆりかもめ 東京臨海新交通臨海線"
+ ],
+ "lon": 139.773109,
+ "lat": 35.621355,
+ "passengers": {
+  "year": 2024,
+  "count": 3503
+ },
+ "municipality_code": "13108",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 0,
+  "kindergarten_count": 0,
+  "pediatric_clinic_count": 0,
+  "hospital_count": 0,
+  "elementary_district": "東雲小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": null,
+  "yoy_avg_pct": null,
+  "points": 0
+ },
+ "child_population": {
+  "years": {
+   "2025": 129,
+   "2030": 203,
+   "2035": 232,
+   "2040": 174,
+   "2045": 115,
+   "2050": 86,
+   "2055": 108,
+   "2060": 139,
+   "2065": 154,
+   "2070": 148
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 80.3
+ },
+ "municipal": {
+  "name": "江東区",
+  "preschool_population": "21470",
+  "childcare_users": "14835",
+  "childcare_rate_pct": "69.1",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

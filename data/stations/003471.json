@@ -1,0 +1,70 @@
+{
+ "id": "003471",
+ "name": "雑司が谷",
+ "lines": [
+  "東京地下鉄 13号線副都心線"
+ ],
+ "lon": 139.714723,
+ "lat": 35.720211,
+ "passengers": {
+  "year": 2024,
+  "count": 19401
+ },
+ "municipality_code": "13116",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 31,
+  "kindergarten_count": 10,
+  "pediatric_clinic_count": 16,
+  "hospital_count": 2,
+  "elementary_district": "南池袋小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 26
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 1030667,
+  "yoy_avg_pct": 12.71,
+  "points": 9
+ },
+ "child_population": {
+  "years": {
+   "2025": 5308,
+   "2030": 5486,
+   "2035": 5727,
+   "2040": 5946,
+   "2045": 5937,
+   "2050": 5721,
+   "2055": 5268,
+   "2060": 4900,
+   "2065": 4662,
+   "2070": 4659
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 7.9
+ },
+ "municipal": {
+  "name": "豊島区",
+  "preschool_population": "9157",
+  "childcare_users": "6264",
+  "childcare_rate_pct": "68.4",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

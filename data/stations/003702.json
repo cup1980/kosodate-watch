@@ -1,0 +1,70 @@
+{
+ "id": "003702",
+ "name": "西大島",
+ "lines": [
+  "東京都 10号線新宿線"
+ ],
+ "lon": 139.826324,
+ "lat": 35.689335,
+ "passengers": {
+  "year": 2024,
+  "count": 27698
+ },
+ "municipality_code": "13108",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 41,
+  "kindergarten_count": 7,
+  "pediatric_clinic_count": 18,
+  "hospital_count": 4,
+  "elementary_district": "第一大島小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 3,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 668833,
+  "yoy_avg_pct": 12.53,
+  "points": 6
+ },
+ "child_population": {
+  "years": {
+   "2025": 9102,
+   "2030": 9492,
+   "2035": 9865,
+   "2040": 9738,
+   "2045": 9398,
+   "2050": 8995,
+   "2055": 8689,
+   "2060": 8493,
+   "2065": 8399,
+   "2070": 8340
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 8.4
+ },
+ "municipal": {
+  "name": "江東区",
+  "preschool_population": "21470",
+  "childcare_users": "14835",
+  "childcare_rate_pct": "69.1",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

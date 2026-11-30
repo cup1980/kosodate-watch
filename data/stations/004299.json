@@ -1,0 +1,70 @@
+{
+ "id": "004299",
+ "name": "鵜の木",
+ "lines": [
+  "東急電鉄 東急多摩川線"
+ ],
+ "lon": 139.680541,
+ "lat": 35.575381,
+ "passengers": {
+  "year": 2024,
+  "count": 19463
+ },
+ "municipality_code": "13111",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 28,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 13,
+  "hospital_count": 1,
+  "elementary_district": "嶺町小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 21
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 621600,
+  "yoy_avg_pct": 7.04,
+  "points": 5
+ },
+ "child_population": {
+  "years": {
+   "2025": 5316,
+   "2030": 4990,
+   "2035": 4871,
+   "2040": 5024,
+   "2045": 5126,
+   "2050": 5051,
+   "2055": 4752,
+   "2060": 4414,
+   "2065": 4163,
+   "2070": 4086
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -8.4
+ },
+ "municipal": {
+  "name": "大田区",
+  "preschool_population": "26009",
+  "childcare_users": "16499",
+  "childcare_rate_pct": "63.4",
+  "waiting_children": "48",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

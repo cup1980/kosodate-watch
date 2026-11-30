@@ -1,0 +1,70 @@
+{
+ "id": "004001",
+ "name": "市場前",
+ "lines": [
+  "ゆりかもめ 東京臨海新交通臨海線"
+ ],
+ "lon": 139.785662,
+ "lat": 35.645684,
+ "passengers": {
+  "year": 2024,
+  "count": 16534
+ },
+ "municipality_code": "13108",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 6,
+  "kindergarten_count": 1,
+  "pediatric_clinic_count": 1,
+  "hospital_count": 0,
+  "elementary_district": "豊洲西小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 1170000,
+  "yoy_avg_pct": 17.0,
+  "points": 1
+ },
+ "child_population": {
+  "years": {
+   "2025": 1903,
+   "2030": 1538,
+   "2035": 1168,
+   "2040": 1210,
+   "2045": 1352,
+   "2050": 1493,
+   "2055": 1519,
+   "2060": 1431,
+   "2065": 1265,
+   "2070": 1171
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -38.6
+ },
+ "municipal": {
+  "name": "江東区",
+  "preschool_population": "21470",
+  "childcare_users": "14835",
+  "childcare_rate_pct": "69.1",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

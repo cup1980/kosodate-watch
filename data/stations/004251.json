@@ -1,0 +1,70 @@
+{
+ "id": "004251",
+ "name": "大井競馬場前",
+ "lines": [
+  "東京モノレール 東京モノレール羽田空港線"
+ ],
+ "lon": 139.74721,
+ "lat": 35.59503,
+ "passengers": {
+  "year": 2024,
+  "count": 11828
+ },
+ "municipality_code": "13109",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 12,
+  "kindergarten_count": 2,
+  "pediatric_clinic_count": 7,
+  "hospital_count": 0,
+  "elementary_district": null
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 1
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 913000,
+  "yoy_avg_pct": 12.7,
+  "points": 1
+ },
+ "child_population": {
+  "years": {
+   "2025": 2711,
+   "2030": 2353,
+   "2035": 2105,
+   "2040": 2343,
+   "2045": 2578,
+   "2050": 2636,
+   "2055": 2482,
+   "2060": 2249,
+   "2065": 2074,
+   "2070": 2044
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -22.4
+ },
+ "municipal": {
+  "name": "品川区",
+  "preschool_population": "17355",
+  "childcare_users": "11279",
+  "childcare_rate_pct": "65.0",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

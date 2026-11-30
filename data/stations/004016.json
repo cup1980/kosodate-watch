@@ -1,0 +1,71 @@
+{
+ "id": "004016",
+ "name": "三軒茶屋",
+ "lines": [
+  "東急電鉄 世田谷線",
+  "東急電鉄 田園都市線"
+ ],
+ "lon": 139.670219,
+ "lat": 35.64374,
+ "passengers": {
+  "year": 2024,
+  "count": 167214
+ },
+ "municipality_code": "13112",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 34,
+  "kindergarten_count": 9,
+  "pediatric_clinic_count": 18,
+  "hospital_count": 4,
+  "elementary_district": "太子堂小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 0,
+  "landslide": {
+   "zones_within_radius": 0
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 1010500,
+  "yoy_avg_pct": 9.09,
+  "points": 8
+ },
+ "child_population": {
+  "years": {
+   "2025": 8046,
+   "2030": 8461,
+   "2035": 8506,
+   "2040": 7879,
+   "2045": 7341,
+   "2050": 7059,
+   "2055": 6942,
+   "2060": 6890,
+   "2065": 6725,
+   "2070": 6549
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 5.7
+ },
+ "municipal": {
+  "name": "世田谷区",
+  "preschool_population": "35148",
+  "childcare_users": "20079",
+  "childcare_rate_pct": "57.1",
+  "waiting_children": "166",
+  "waiting_children_prev_year": "47",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

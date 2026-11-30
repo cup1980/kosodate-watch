@@ -1,0 +1,70 @@
+{
+ "id": "004205",
+ "name": "尾山台",
+ "lines": [
+  "東急電鉄 大井町線"
+ ],
+ "lon": 139.654126,
+ "lat": 35.606946,
+ "passengers": {
+  "year": 2024,
+  "count": 30971
+ },
+ "municipality_code": "13112",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 16,
+  "kindergarten_count": 4,
+  "pediatric_clinic_count": 12,
+  "hospital_count": 1,
+  "elementary_district": "尾山台小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 1,
+  "landslide": {
+   "zones_within_radius": 33
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 911333,
+  "yoy_avg_pct": 6.69,
+  "points": 9
+ },
+ "child_population": {
+  "years": {
+   "2025": 5153,
+   "2030": 4814,
+   "2035": 4733,
+   "2040": 4963,
+   "2045": 5066,
+   "2050": 4977,
+   "2055": 4672,
+   "2060": 4349,
+   "2065": 4108,
+   "2070": 4081
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -8.2
+ },
+ "municipal": {
+  "name": "世田谷区",
+  "preschool_population": "35148",
+  "childcare_users": "20079",
+  "childcare_rate_pct": "57.1",
+  "waiting_children": "166",
+  "waiting_children_prev_year": "47",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

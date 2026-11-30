@@ -1,0 +1,70 @@
+{
+ "id": "003544",
+ "name": "西早稲田",
+ "lines": [
+  "東京地下鉄 13号線副都心線"
+ ],
+ "lon": 139.709158,
+ "lat": 35.707992,
+ "passengers": {
+  "year": 2024,
+  "count": 37411
+ },
+ "municipality_code": "13104",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 27,
+  "kindergarten_count": 6,
+  "pediatric_clinic_count": 22,
+  "hospital_count": 4,
+  "elementary_district": "東戸山小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 1,
+  "landslide": {
+   "zones_within_radius": 18
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 1128429,
+  "yoy_avg_pct": 14.34,
+  "points": 7
+ },
+ "child_population": {
+  "years": {
+   "2025": 4758,
+   "2030": 5026,
+   "2035": 5372,
+   "2040": 5441,
+   "2045": 5273,
+   "2050": 4983,
+   "2055": 4545,
+   "2060": 4255,
+   "2065": 4088,
+   "2070": 4086
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": 12.9
+ },
+ "municipal": {
+  "name": "新宿区",
+  "preschool_population": "10033",
+  "childcare_users": "6440",
+  "childcare_rate_pct": "64.2",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}

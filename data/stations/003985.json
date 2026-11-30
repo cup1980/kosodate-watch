@@ -1,0 +1,70 @@
+{
+ "id": "003985",
+ "name": "代官山",
+ "lines": [
+  "東急電鉄 東横線"
+ ],
+ "lon": 139.7035,
+ "lat": 35.648247,
+ "passengers": {
+  "year": 2024,
+  "count": 28772
+ },
+ "municipality_code": "13113",
+ "radius_m": 1000,
+ "kosodate": {
+  "nursery_count": 22,
+  "kindergarten_count": 3,
+  "pediatric_clinic_count": 15,
+  "hospital_count": 1,
+  "elementary_district": "猿楽小学校"
+ },
+ "risk": {
+  "flood_depth_rank_at_station": 2,
+  "landslide": {
+   "zones_within_radius": 15
+  }
+ },
+ "land_price": {
+  "year": 2026,
+  "residential_avg_yen_m2": 2138750,
+  "yoy_avg_pct": 11.96,
+  "points": 8
+ },
+ "child_population": {
+  "years": {
+   "2025": 4977,
+   "2030": 4848,
+   "2035": 4714,
+   "2040": 4760,
+   "2045": 4845,
+   "2050": 4853,
+   "2055": 4642,
+   "2060": 4377,
+   "2065": 4132,
+   "2070": 4072
+  },
+  "base_year": 2025,
+  "target_year": 2035,
+  "change_pct_10y": -5.3
+ },
+ "municipal": {
+  "name": "渋谷区",
+  "preschool_population": "8567",
+  "childcare_users": "4904",
+  "childcare_rate_pct": "57.2",
+  "waiting_children": "0",
+  "waiting_children_prev_year": "0",
+  "waiting_children_date": "2026-04-01",
+  "medical_aid_until": "18歳年度末",
+  "medical_aid_income_limit": "なし",
+  "medical_aid_copay": "なし",
+  "source": "東京都福祉局「都内の保育サービスの状況について」表4（令和8年4月1日現在）／子ども医療費助成は23区共通（各区公式サイト）"
+ },
+ "meta": {
+  "schema_version": 1,
+  "generated_at": "2026-11-30",
+  "attribution": "出典：国土交通省 不動産情報ライブラリ（国土数値情報ほか）をもとに作成",
+  "credit": "このサービスは、国土交通省の不動産情報ライブラリのAPI機能を使用していますが、提供情報の最新性、正確性、完全性等が保証されたものではありません"
+ }
+}
