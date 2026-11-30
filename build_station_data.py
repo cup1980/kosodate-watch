@@ -111,8 +111,38 @@ def build_station_master(client: ReinfolibClient, bbox: tuple) -> list[dict]:
                 "passengers": {"year": pax_year, "count": pax_count},
             }
         )
+    stations = merge_same_name(stations)
     stations.sort(key=lambda s: -(s["passengers"]["count"] or 0))
     return stations
+
+
+# 休止・廃止が決まっている路線（駅ページを作らない）
+EXCLUDE_LINE_KEYWORDS = ("上野懸垂線",)
+
+
+def merge_same_name(stations: list[dict], max_m: float = 1000) -> list[dict]:
+    """同じ駅名で1km以内の駅グループを1駅にまとめる（例: 池袋の副都心線、浅草のTX）。
+
+    国土数値情報のグループコードは事業者や構内が離れると別になるため、同名の駅ページが
+    重複してしまう。乗降客数の多いグループを代表にし、路線と乗降客数を合算する。
+    """
+    stations = [s for s in stations if not all(any(k in l for k in EXCLUDE_LINE_KEYWORDS) for l in s["lines"])]
+    ordered = sorted(stations, key=lambda s: -(s["passengers"]["count"] or 0))
+    merged: list[dict] = []
+    for s in ordered:
+        host = next(
+            (m for m in merged if m["name"] == s["name"] and haversine_m(m["lon"], m["lat"], s["lon"], s["lat"]) <= max_m),
+            None,
+        )
+        if host is None:
+            merged.append({**s, "lines": list(s["lines"]), "passengers": dict(s["passengers"])})
+            continue
+        host["lines"] = sorted(set(host["lines"]) | set(s["lines"]))
+        hp, sp = host["passengers"], s["passengers"]
+        if sp["count"] is not None and (hp["year"] is None or sp["year"] == hp["year"]):
+            hp["count"] = (hp["count"] or 0) + sp["count"]
+            hp["year"] = sp["year"]
+    return merged
 
 
 # ---------------------------------------------------------------------------
@@ -344,6 +374,10 @@ def main(argv: list[str] | None = None, client: ReinfolibClient | None = None) -
 
     municipal = load_municipal_csv(args.municipal_csv)
     os.makedirs(os.path.join(args.out, "stations"), exist_ok=True)
+    # 統合・廃止で消えた駅のファイルが残らないよう、前回分を消してから書き出す
+    for name in os.listdir(os.path.join(args.out, "stations")):
+        if name.endswith(".json"):
+            os.remove(os.path.join(args.out, "stations", name))
 
     index = []
     for i, st in enumerate(stations, 1):

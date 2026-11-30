@@ -56,6 +56,10 @@ WORLD = {
         station_line(*B, "駅B", "S4", "G2", "JR東日本", "中央線", 80000),
         station_line(*C, "駅C", "S5", "G3", "東急電鉄", "東横線", 120000),
         station_line(*D, "駅D", "S6", "G4", "東急電鉄", "田園都市線", 70000),
+        # 駅Aと同名で400m離れた別グループ（まとめられるべき）
+        station_line(A[0] + 0.0044, A[1], "駅A", "S7", "G9", "東京地下鉄", "副都心線", 30000),
+        # 休止路線の駅（除外されるべき）
+        station_line(B[0], B[1] + 0.004, "休止駅", "S8", "G8", "東京都", "上野懸垂線", 100),
     ],
     "XKT007": [
         point(A[0] + 0.002, A[1], administrativeAreaCode="13204", preSchoolName_ja="幼A1", schoolClassCode=1),
@@ -139,8 +143,9 @@ def run():
         assert set(index) == {"駅A", "駅B", "駅C", "駅D"}, index.keys()
 
         a = json.load(open(os.path.join(out, "stations", "G1.json"), encoding="utf-8"))
-        assert a["passengers"] == {"year": 2023, "count": 150000}, a["passengers"]  # dup=2 は除外
-        assert a["lines"] == ["JR東日本 中央線", "JR東日本 総武線", "京王電鉄 井の頭線"], a["lines"]
+        assert a["passengers"] == {"year": 2023, "count": 180000}, a["passengers"]  # dup=2 は除外、同名駅G9を合算
+        assert a["lines"] == ["JR東日本 中央線", "JR東日本 総武線", "京王電鉄 井の頭線", "東京地下鉄 副都心線"], a["lines"]
+        assert not os.path.exists(os.path.join(out, "stations", "G9.json"))  # 同名駅は代表に統合
         assert a["municipality_code"] == "13204"
         k = a["kosodate"]
         assert k["nursery_count"] == 2, k          # 5km先の保育園は数えない
